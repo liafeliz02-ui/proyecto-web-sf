@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con Lia Shop Carteras.">
+  <title>Contacto | Lia Shop Carteras</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Lia Shop <span>Carteras</span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>Contáctanos</h1>
+      <p>¿Tienes preguntas o quieres hacer un pedido? Escríbenos.</p>
+    </section>
+
+    <section class="content">
+      <form id="form-contacto" class="form" novalidate>
+        <div class="field">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name">
+          <span class="error" id="error-nombre" role="alert"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+          <span class="error" id="error-email" role="alert"></span>
+        </div>
+
+        <div class="field">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" required
+                 pattern="[0-9]{10}" placeholder="8091234567" autocomplete="tel">
+          <span class="error" id="error-telefono" role="alert"></span>
+        </div>
+
+        <div class="field">
+          <label for="asunto">Asunto</label>
+          <select id="asunto" name="asunto" required>
+            <option value="">Selecciona una opción</option>
+            <option value="pedido">Hacer un pedido</option>
+            <option value="consulta">Consulta de producto</option>
+            <option value="reclamo">Reclamo</option>
+          </select>
+          <span class="error" id="error-asunto" role="alert"></span>
+        </div>
+
+        <div class="field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required minlength="10"></textarea>
+          <span class="error" id="error-mensaje" role="alert"></span>
+        </div>
+
+        <button type="submit" class="btn">Enviar mensaje</button>
+        <p id="form-exito" class="exito" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Lia Shop Carteras. Proyecto final UCATEBA — [Tu nombre]</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

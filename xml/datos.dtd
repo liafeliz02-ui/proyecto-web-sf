@@ -1,0 +1,16 @@
+<!ELEMENT catalogo (cartera+)>
+
+<!ELEMENT cartera (nombre, categoria, color, material, precio, stock, descripcion, imagen)>
+<!ATTLIST cartera
+  id        ID            #REQUIRED
+  destacada (si|no)       "no">
+
+<!ELEMENT nombre      (#PCDATA)>
+<!ELEMENT categoria   (#PCDATA)>
+<!ELEMENT color       (#PCDATA)>
+<!ELEMENT material    (#PCDATA)>
+<!ELEMENT precio      (#PCDATA)>
+<!ATTLIST precio moneda CDATA "RD$">
+<!ELEMENT stock       (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT imagen      (#PCDATA)>

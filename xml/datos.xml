@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+
+  <cartera id="c01" destacada="si">
+    <nombre>Cartera Rosa Elegante</nombre>
+    <categoria>Mano</categoria>
+    <color>Rosado</color>
+    <material>Cuero sintético</material>
+    <precio moneda="RD$">1850</precio>
+    <stock>12</stock>
+    <descripcion>Cartera de mano con cierre dorado, ideal para salidas y eventos.</descripcion>
+    <imagen>img/cartera1.jpg</imagen>
+  </cartera>
+
+  <cartera id="c02">
+    <nombre>Bolso Clásico Negro</nombre>
+    <categoria>Hombro</categoria>
+    <color>Negro</color>
+    <material>Cuero sintético</material>
+    <precio moneda="RD$">2400</precio>
+    <stock>8</stock>
+    <descripcion>Bolso amplio de hombro, perfecto para el trabajo o la universidad.</descripcion>
+    <imagen>img/cartera2.jpg</imagen>
+  </cartera>
+
+  <cartera id="c03" destacada="si">
+    <nombre>Mini Bag Dorada</nombre>
+    <categoria>Mini</categoria>
+    <color>Dorado</color>
+    <material>Charol</material>
+    <precio moneda="RD$">1500</precio>
+    <stock>15</stock>
+    <descripcion>Mini bolso con cadena, pequeño pero con mucho estilo.</descripcion>
+    <imagen>img/cartera3.jpg</imagen>
+  </cartera>
+
+  <cartera id="c04">
+    <nombre>Mochila Urbana Beige</nombre>
+    <categoria>Mochila</categoria>
+    <color>Beige</color>
+    <material>Lona</material>
+    <precio moneda="RD$">2100</precio>
+    <stock>10</stock>
+    <descripcion>Mochila ligera con varios compartimentos para el día a día.</descripcion>
+    <imagen>img/cartera4.jpg</imagen>
+  </cartera>
+
+  <cartera id="c05">
+    <nombre>Cartera Billetera Roja</nombre>
+    <categoria>Billetera</categoria>
+    <color>Rojo</color>
+    <material>Cuero genuino</material>
+    <precio moneda="RD$">950</precio>
+    <stock>25</stock>
+    <descripcion>Billetera compacta con espacio para tarjetas, billetes y monedas.</descripcion>
+    <imagen>img/cartera5.jpg</imagen>
+  </cartera>
+
+  <cartera id="c06" destacada="si">
+    <nombre>Tote Bag Blanca</nombre>
+    <categoria>Tote</categoria>
+    <color>Blanco</color>
+    <material>Cuero sintético</material>
+    <precio moneda="RD$">2750</precio>
+    <stock>6</stock>
+    <descripcion>Bolso grande tipo tote, cómodo para llevar laptop y libros.</descripcion>
+    <imagen>img/cartera6.jpg</imagen>
+  </cartera>
+
+  <cartera id="c07">
+    <nombre>Crossbody Azul Marino</nombre>
+    <categoria>Crossbody</categoria>
+    <color>Azul</color>
+    <material>Cuero sintético</material>
+    <precio moneda="RD$">1700</precio>
+    <stock>14</stock>
+    <descripcion>Bolso cruzado con correa ajustable, práctico y liviano.</descripcion>
+    <imagen>img/cartera7.jpg</imagen>
+  </cartera>
+
+  <cartera id="c08">
+    <nombre>Clutch Plateada de Fiesta</nombre>
+    <categoria>Clutch</categoria>
+    <color>Plateado</color>
+    <material>Satén</material>
+    <precio moneda="RD$">1300</precio>
+    <stock>9</stock>
+    <descripcion>Clutch brillante para bodas, graduaciones y fiestas.</descripcion>
+    <imagen>img/cartera8.jpg</imagen>
+  </cartera>
+
+</catalogo>

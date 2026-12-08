@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de carteras de Lia Shop Carteras.">
+  <title>Catálogo | Lia Shop Carteras</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Lia Shop <span>Carteras</span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html" class="active" aria-current="page">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>Catálogo de carteras</h1>
+      <p>Nuestros productos, cargados dinámicamente desde XML con XSLT.</p>
+    </section>
+
+    <section class="content">
+      <h2>Productos</h2>
+      <!-- Aquí se inserta el resultado del XSLT -->
+      <div id="catalogo" aria-live="polite">
+        <p>Cargando catálogo...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Lia Shop Carteras. Proyecto final UCATEBA — [Tu nombre]</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
